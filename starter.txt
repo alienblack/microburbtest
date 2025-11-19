@@ -1,0 +1,210 @@
+What are all the metrics that investors look for in real estate? Include and mark ones that are innovative and not yet common in Australia. 
+ChatGPT said:
+Here’s a structured rundown of the metrics investors look for in real estate, separated into conventional vs. innovative/under-used in Australia. I’ll also mark the innovative ones clearly.
+
+🔑 Conventional Investor Metrics
+These are well-established and widely used in Australia and globally:
+* Capital Growth (Historical & Forecasted) – past and projected price appreciation.
+* Rental Yield (Gross & Net) – rental income relative to purchase price.
+* Vacancy Rate – % of rental properties currently vacant.
+* Days on Market (DOM) – how quickly properties in the area sell.
+* Auction Clearance Rates – measure of demand/competition in certain markets.
+* Price-to-Income Ratio – affordability relative to local wages.
+* Price-to-Rent Ratio – buy vs rent economics.
+* Cash Flow (Positive/Negative) – net income after expenses.
+* Loan-to-Value Ratio (LVR) – debt compared to property value.
+* Equity Growth – build-up of owner’s equity over time.
+* Supply Pipeline – number of new dwellings approved/under construction.
+* Demographics (Population Growth, Age, Income, Migration) – demand drivers.
+* Infrastructure Pipeline – transport, schools, hospitals.
+* Crime Rate – safety perception.
+* School Quality (NAPLAN scores, reputation) – key for family demand.
+* Employment & Economic Drivers – local industry strength.
+
+🌱 Innovative / Less-Common Metrics (especially underused in Australia)
+These are emerging globally or only lightly adopted in Australia. They often give investors an edge:
+* Public Housing Density (and within radiuses) ✅ (Microburbs does this) – proximity to government housing clusters, linked to long-term growth patterns.
+* Financial Stress Index ✅ – % of households in mortgage or rental stress. Rarely surfaced in property platforms.
+* Walkability / Liveability Scores – US investors use WalkScore heavily; in Australia it’s fragmented.
+* Climate Risk Overlays ✅ – bushfire, flood, erosion, sea-level rise, heat island effects. Rarely combined into a single investability metric.
+* Noise & Pollution Maps ✅ – aircraft, road, industry noise. Common in EU, scarce here.
+* Gentrification Indicators – growth in young professionals, café density, creative industries.
+* Diversity of Employment Base ✅ – resilience against industry downturns (e.g. mining vs. knowledge industries).
+* Household Formation Trends – shifts in household size, co-living growth.
+* Urban Infill Potential – zoning flexibility, likelihood of densification.
+* Investor Share of Purchases – % of sales going to investors vs. owner-occupiers (ABS tracks it but not widely used by buyers).
+* Short-Term Rental (Airbnb) Penetration – higher can signal both opportunity and risk.
+* Green/Energy Efficiency Ratings ✅ – e.g. BASIX, NatHERS, solar uptake, future compliance risk.
+* Insurance Affordability Index ✅ – premiums as % of income; especially relevant in flood/fire zones.
+* Health Outcomes / Longevity by Area – used in the US to correlate with desirability; untapped here.
+* Cultural Amenities Index – density of theatres, galleries, live venues.
+* Transaction Liquidity ✅ – turnover rate per street/suburb (how easy it is to exit).
+* Price Volatility / Downside Risk ✅ – variance in price growth, not just averages.
+* Commuter Resilience – sensitivity of demand to remote work trends, commute times.
+* Retail Vacancy & Mix – strength/diversity of local business ecosystem.
+* Hedonic Rent-to-Price Ratio by Dwelling Type ✅ – unit vs house divergence within micro-locations.
+
+📌 Summary
+* Mainstream in Australia: capital growth, rental yield, vacancy, demographics, infrastructure, schools, crime.
+* Innovative / Not yet common:
+    * Public housing % within radiuses
+    * Financial stress index
+    * Climate overlays & insurance affordability
+    * Noise & pollution maps
+    * Employment base diversity
+    * Street/suburb turnover liquidity
+    * Price volatility metrics
+    * Gentrification & cultural signals
+    * Hedonic rent/price splits
+These innovative ones are where investors can find alpha before they become mainstream—exactly the space where Microburbs already differentiates.
+
+👉 Do you want me to map which of these Microburbs already covers vs. which could be future opportunities to build into our products?
+You said:
+Go into more detail
+ChatGPT said:
+Perfect — let’s really unpack this so it’s more like a comprehensive taxonomy of real estate investor metrics, with explanations, why they matter, and which are innovative (💡).
+
+🔑 1. Conventional Core Metrics (well-established in Australia)
+These are the bread and butter of property investing:
+Capital Growth
+* Definition: % increase in property values over time.
+* Use: Primary driver of long-term returns.
+* Limit: Historical growth doesn’t guarantee future growth.
+Rental Yield (Gross & Net)
+* Definition: Rent ÷ Property Value, gross before costs, net after.
+* Use: Balances growth vs income strategy.
+* Limit: Net yield depends heavily on expense assumptions.
+Vacancy Rate
+* Definition: % of rental stock currently unlet.
+* Use: Proxy for rental demand; low = strong market.
+* Rule of thumb: <2% = landlord’s market.
+Days on Market (DOM)
+* Definition: Median number of days properties take to sell.
+* Use: Demand signal; shorter = higher buyer competition.
+Auction Clearance Rate
+* Definition: % of auctions resulting in a sale.
+* Use: Demand indicator in auction-driven cities (Sydney, Melbourne).
+* Limit: Less relevant outside capitals.
+Price-to-Income Ratio
+* Definition: Median property price ÷ Median household income.
+* Use: Long-term affordability marker.
+Price-to-Rent Ratio
+* Definition: Median property price ÷ Annual rent.
+* Use: Buy vs rent economics.
+Loan-to-Value Ratio (LVR)
+* Definition: Loan ÷ Property Value.
+* Use: Risk measure for lenders and buyers.
+Equity Growth
+* Definition: Accumulation of owner’s equity as debt is repaid + property grows.
+* Use: Key for portfolio leverage.
+Supply Pipeline
+* Definition: Approvals and commencements in the area.
+* Use: Predicts future oversupply.
+Demographic Drivers
+* Population growth
+* Household size
+* Income levels
+* Migration trends
+Infrastructure Pipeline
+* Transport upgrades, schools, hospitals, retail.
+* Use: Strong forward-looking growth predictor.
+Crime Rate
+* Definition: Reported crime incidents per 1000 people.
+* Use: Strong driver of desirability.
+School Quality
+* Measures: NAPLAN, ICSEA, catchment zones.
+* Use: Key family demand driver.
+
+🌱 2. Emerging & Innovative Metrics (💡 = not yet common in Australia)
+Public Housing Density 💡
+* Definition: % of dwellings that are public housing, within specific radiuses (e.g. 500m, 1km).
+* Why: Long-term capital growth correlates with socio-economic status; clustering of public housing can suppress values.
+* Status: Rarely visible in Australia. Microburbs pioneered this.
+Financial Stress Index 💡
+* Definition: % of households spending >30% of income on housing (mortgage or rent).
+* Why: High stress = vulnerability to forced sales, defaults, suppressed demand.
+* Status: Available in census but almost never packaged for investors.
+Walkability / Liveability Scores
+* Definition: Accessibility of daily needs by foot (schools, shops, parks).
+* Why: International evidence links high walkability with price resilience.
+* Status: Popular in US (WalkScore). In AU: fragmented, under-used.
+Climate Risk Overlays 💡
+* Factors: Bushfire, flood, coastal erosion, heat vulnerability, sea-level rise.
+* Why: Increasingly drives insurance costs and resale risk.
+* Status: Not widely factored into mainstream property tools.
+Noise & Pollution Maps 💡
+* Sources: Aircraft flight paths, motorways, industrial areas.
+* Why: Buyers increasingly consider lifestyle disruption.
+* Status: Rare in AU property search tools; widely available in EU.
+Gentrification Indicators
+* Measures: Growth in young professional households, café density, creative industry jobs, cultural venues.
+* Why: Early signal for above-average growth.
+* Status: Discussed qualitatively, rarely quantified in AU.
+Employment Base Diversity 💡
+* Definition: Herfindahl index of employment sectors in an area.
+* Why: Resilience to single-industry downturns (e.g. mining towns).
+* Status: Almost never presented to property investors in AU.
+Household Formation Trends
+* Definition: Average household size, lone-person household growth.
+* Why: Directly drives dwelling demand beyond population growth.
+Urban Infill Potential
+* Definition: Zoning and land use potential.
+* Why: Sites with up-zoning or subdivision potential outperform.
+* Status: Used by developers, but not mainstream investor tools.
+Investor Share of Purchases 💡
+* Definition: % of transactions by investors vs owner-occupiers.
+* Why: High share can inflate markets, but also means resilience of rental stock.
+* Status: Available in ABS finance stats, not exposed to public.
+Short-Term Rental Penetration
+* Definition: Share of dwellings listed on Airbnb/Stayz.
+* Why: Impacts rental supply, yields, regulation risk.
+* Status: Used in some tourism areas, not mainstream.
+Green/Energy Efficiency Ratings 💡
+* Metrics: BASIX, NatHERS, solar penetration.
+* Why: Future cost savings + compliance advantage.
+* Status: Rarely integrated into consumer property analytics.
+Insurance Affordability Index 💡
+* Definition: Median insurance premium ÷ Median income.
+* Why: In high-risk zones (flood, cyclone) premiums can kill growth.
+* Status: Critical but invisible in most tools.
+Health Outcomes / Longevity 💡
+* Definition: Local health stats, life expectancy.
+* Why: Strong indirect predictor of suburb desirability.
+* Status: Used in US (Blue Zone studies), barely used in AU property.
+Cultural Amenities Index
+* Definition: Density of galleries, live venues, theatres.
+* Why: Correlates with gentrification and desirability.
+Transaction Liquidity 💡
+* Definition: Number of sales ÷ Total dwellings per year.
+* Why: Measures ease of exit; high liquidity = safer investment.
+* Status: Almost never presented to investors in AU.
+Price Volatility / Downside Risk 💡
+* Definition: Standard deviation of historical growth rates.
+* Why: Helps quantify “risk” not just return.
+* Status: Almost unused outside institutional investors.
+Commuter Resilience
+* Definition: Sensitivity of demand to remote work vs commuting times.
+* Why: Key post-COVID trend.
+* Status: Only anecdotal in AU tools.
+Retail Vacancy & Mix
+* Definition: % of local shops empty, or mix of chain vs independent stores.
+* Why: Signals local economy vibrancy.
+Hedonic Rent-to-Price Ratios 💡
+* Definition: House vs unit rent/price divergences at micro-location level.
+* Why: Pinpoints over/undervalued property types.
+* Status: Very rare in consumer-facing tools.
+
+📊 3. Grouped by Strategic Investor Questions
+Growth Potential
+* Capital growth, infrastructure pipeline, demographics, gentrification, public housing %, employment diversity 💡.
+Yield / Cashflow
+* Rental yield, vacancy, DOM, short-term rental penetration 💡, financial stress 💡.
+Risk
+* Climate overlays 💡, insurance affordability 💡, price volatility 💡, turnover liquidity 💡.
+Lifestyle & Demand
+* Schools, crime, walkability, cultural amenities, noise/pollution 💡.
+
+✅ Bottom line:
+* Conventional: everyone uses them (growth, yield, vacancy, infra, schools).
+* Innovative (💡): public housing %, financial stress, climate/insurance overlays, turnover liquidity, price volatility, employment base diversity, Airbnb penetration, noise/pollution.
+These are the alpha-generating metrics — where Microburbs is already leading and can continue to push.
